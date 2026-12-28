@@ -4,6 +4,8 @@ After 14 years in physical security and CCTV, I’m moving into cyber security. 
 
 ## Network defence lab
 
+[View the pfSense and Snort lab, network diagram and test results](https://github.com/Readzer/pfsense-snort-lab)
+
 **Snort · Detection and prevention**  
 How could I tell whether Snort had actually stopped the traffic? I compared alerts with the blocked hosts list. After I removed the test source from the list and repeated the test, Snort blocked it again. That second test helped me distinguish a fresh block from one left over from the first run.
 
